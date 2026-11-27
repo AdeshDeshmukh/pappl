@@ -2,7 +2,7 @@ name: Build
 
 on:
   push:
-    branches: [ master, v1.4.x ]
+    branches: [ master, v1.4.x, test/client-listener-limit-ci ]
   pull_request:
     branches: [ master ]
   workflow_dispatch:
